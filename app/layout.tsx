@@ -19,7 +19,6 @@ export const metadata: Metadata = {
   title: 'Flowchat — Automation for people who gave up on automation tools',
   description:
     'Describe what you want in plain English. Flowchat builds and runs your automations forever. No setup, no flowcharts, no learning curve.',
-  generator: 'v0.app',
   icons: {
     icon: [
       {
@@ -50,11 +49,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html
-      lang="en"
-      className={`light bg-background ${geist.variable} ${instrumentSerif.variable}`}
-    >
-      <body className="font-sans antialiased">
+    <html lang="en" className="light bg-background">
+      <body className={`font-sans antialiased ${geist.variable} ${instrumentSerif.variable}`}>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

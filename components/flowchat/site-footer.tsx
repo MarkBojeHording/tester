@@ -1,21 +1,13 @@
-import { Sparkles } from "lucide-react"
-
 export function SiteFooter() {
   return (
-    <footer className="bg-background">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-10 sm:flex-row">
-        <div className="flex items-center gap-2 font-semibold tracking-tight">
-          <span className="flex size-7 items-center justify-center rounded-lg bg-primary">
-            <Sparkles size={16} className="text-gold" />
-          </span>
-          Flowchat
+    <footer className="border-t border-border/60 bg-secondary/40">
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-8 text-sm text-muted-foreground sm:flex-row">
+        <span className="font-medium text-foreground">Flowchat</span>
+        <div className="flex gap-6">
+          <a href="/privacy" className="transition-colors hover:text-foreground">Privacy</a>
+          <a href="/terms" className="transition-colors hover:text-foreground">Terms</a>
         </div>
-        <p className="text-sm text-muted-foreground">
-          The only automation tool built for people who gave up on automation tools.
-        </p>
-        <p className="text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Flowchat
-        </p>
+        <span>© {new Date().getFullYear()} Flowchat</span>
       </div>
     </footer>
   )
